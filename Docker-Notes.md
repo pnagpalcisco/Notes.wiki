@@ -1,5 +1,8 @@
 Docker Notes
 
 Advantages of Docker:
+It solves the problem that occurs because the softwares are developed in a system which has its own runtime environment and dependancies. These softwares don't always work perfectly on some other systems which might have different configurations. 
+Docker solve this problem by packaging the software along with the dependencies.
 
-<img width="386" alt="image" src="https://github.com/pnagpalcisco/Notes/assets/66023024/82b28fa4-0792-4a47-8d44-c5d6195ec33b">
+Install docker - Ubuntu
+
