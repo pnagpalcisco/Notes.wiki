@@ -9,3 +9,5 @@ Install docker - Ubuntu
 Docker image and container:
 Docker image is a file that contains application and related dependancies to run it.
 Container is the running form of the image
+
+Docker identification:
